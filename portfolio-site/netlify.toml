@@ -1,0 +1,10 @@
+# Netlify settings: no build step needed, the site is plain HTML.
+[build]
+  publish = "."
+  command = ""
+
+# Always fetch the newest content after you publish from /admin
+[[headers]]
+  for = "/content/*"
+  [headers.values]
+    Cache-Control = "no-cache"

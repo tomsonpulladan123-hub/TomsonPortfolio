@@ -1,0 +1,220 @@
+{
+  "projects": [
+    {
+      "title": "Solace Coffee",
+      "slug": "solace-coffee",
+      "category": "Branding",
+      "year": "2026",
+      "client": "Solace Coffee",
+      "role": "Design & art direction",
+      "size": "wide",
+      "cover": "images/uploads/solace-coffee-cover.jpg",
+      "summary": "A branding project for Solace Coffee.",
+      "description": "Write the story of this project here: the brief, your idea, and the result.\n\nFor Solace Coffee, the goal was to build a visual language that feels confident and warm. Replace this text with your own words from the admin panel.",
+      "link": "",
+      "gallery": [
+        {
+          "image": "images/uploads/solace-coffee-1.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/solace-coffee-2.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/solace-coffee-3.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Monsoon Film Festival",
+      "slug": "monsoon-film-festival",
+      "category": "Poster",
+      "year": "2026",
+      "client": "Monsoon Film Festival",
+      "role": "Design & art direction",
+      "size": "tall",
+      "cover": "images/uploads/monsoon-film-festival-cover.jpg",
+      "summary": "A poster project for Monsoon Film Festival.",
+      "description": "Write the story of this project here: the brief, your idea, and the result.\n\nFor Monsoon Film Festival, the goal was to build a visual language that feels confident and warm. Replace this text with your own words from the admin panel.",
+      "link": "",
+      "gallery": [
+        {
+          "image": "images/uploads/monsoon-film-festival-1.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/monsoon-film-festival-2.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/monsoon-film-festival-3.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Kora Skincare",
+      "slug": "kora-skincare",
+      "category": "Packaging",
+      "year": "2025",
+      "client": "Kora Skincare",
+      "role": "Design & art direction",
+      "size": "normal",
+      "cover": "images/uploads/kora-skincare-cover.jpg",
+      "summary": "A packaging project for Kora Skincare.",
+      "description": "Write the story of this project here: the brief, your idea, and the result.\n\nFor Kora Skincare, the goal was to build a visual language that feels confident and warm. Replace this text with your own words from the admin panel.",
+      "link": "",
+      "gallery": [
+        {
+          "image": "images/uploads/kora-skincare-1.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/kora-skincare-2.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/kora-skincare-3.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Night Market",
+      "slug": "night-market",
+      "category": "Poster",
+      "year": "2025",
+      "client": "Night Market",
+      "role": "Design & art direction",
+      "size": "normal",
+      "cover": "images/uploads/night-market-cover.jpg",
+      "summary": "A poster project for Night Market.",
+      "description": "Write the story of this project here: the brief, your idea, and the result.\n\nFor Night Market, the goal was to build a visual language that feels confident and warm. Replace this text with your own words from the admin panel.",
+      "link": "",
+      "gallery": [
+        {
+          "image": "images/uploads/night-market-1.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/night-market-2.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/night-market-3.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Atlas Magazine",
+      "slug": "atlas-magazine",
+      "category": "Editorial",
+      "year": "2025",
+      "client": "Atlas Magazine",
+      "role": "Design & art direction",
+      "size": "wide",
+      "cover": "images/uploads/atlas-magazine-cover.jpg",
+      "summary": "A editorial project for Atlas Magazine.",
+      "description": "Write the story of this project here: the brief, your idea, and the result.\n\nFor Atlas Magazine, the goal was to build a visual language that feels confident and warm. Replace this text with your own words from the admin panel.",
+      "link": "",
+      "gallery": [
+        {
+          "image": "images/uploads/atlas-magazine-1.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/atlas-magazine-2.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/atlas-magazine-3.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Verde Studio",
+      "slug": "verde-studio",
+      "category": "Branding",
+      "year": "2024",
+      "client": "Verde Studio",
+      "role": "Design & art direction",
+      "size": "normal",
+      "cover": "images/uploads/verde-studio-cover.jpg",
+      "summary": "A branding project for Verde Studio.",
+      "description": "Write the story of this project here: the brief, your idea, and the result.\n\nFor Verde Studio, the goal was to build a visual language that feels confident and warm. Replace this text with your own words from the admin panel.",
+      "link": "",
+      "gallery": [
+        {
+          "image": "images/uploads/verde-studio-1.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/verde-studio-2.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/verde-studio-3.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Type Week 24",
+      "slug": "type-week",
+      "category": "Typography",
+      "year": "2024",
+      "client": "Type Week 24",
+      "role": "Design & art direction",
+      "size": "tall",
+      "cover": "images/uploads/type-week-cover.jpg",
+      "summary": "A typography project for Type Week 24.",
+      "description": "Write the story of this project here: the brief, your idea, and the result.\n\nFor Type Week 24, the goal was to build a visual language that feels confident and warm. Replace this text with your own words from the admin panel.",
+      "link": "",
+      "gallery": [
+        {
+          "image": "images/uploads/type-week-1.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/type-week-2.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/type-week-3.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Halo Tea Co.",
+      "slug": "halo-tea",
+      "category": "Packaging",
+      "year": "2024",
+      "client": "Halo Tea Co.",
+      "role": "Design & art direction",
+      "size": "normal",
+      "cover": "images/uploads/halo-tea-cover.jpg",
+      "summary": "A packaging project for Halo Tea Co..",
+      "description": "Write the story of this project here: the brief, your idea, and the result.\n\nFor Halo Tea Co., the goal was to build a visual language that feels confident and warm. Replace this text with your own words from the admin panel.",
+      "link": "",
+      "gallery": [
+        {
+          "image": "images/uploads/halo-tea-1.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/halo-tea-2.jpg",
+          "caption": ""
+        },
+        {
+          "image": "images/uploads/halo-tea-3.jpg",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}

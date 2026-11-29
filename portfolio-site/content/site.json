@@ -1,0 +1,28 @@
+{
+  "name": "Your Name",
+  "logo": "Your Name®",
+  "role": "Graphic Designer — Brand, Print & Digital",
+  "availability": "Available for freelance — 2027",
+  "location": "Chennai, India",
+  "timezone": "Asia/Kolkata",
+  "heroTitle": [
+    "Graphic designer",
+    "crafting *bold* identities",
+    "& visual stories"
+  ],
+  "heroIntro": "I help brands, studios and people find a clear visual voice, through identity systems, posters, packaging and editorial design.",
+  "marquee": ["Brand identity", "Poster design", "Packaging", "Editorial", "Typography", "Art direction"],
+  "aboutText": "I'm a graphic designer who believes good design is equal parts idea and craft. For the past five years I've worked with startups, cultural spaces and independent brands, building identities that feel simple, honest and impossible to forget.",
+  "portrait": "images/portrait.jpg",
+  "services": ["Brand identity", "Logo & typography", "Posters & print", "Packaging design", "Social & digital"],
+  "contactHeading": "Let's make something *together*",
+  "email": "hello@yourname.com",
+  "phone": "+91 00000 00000",
+  "socials": [
+    { "label": "Instagram", "url": "https://instagram.com/" },
+    { "label": "Behance", "url": "https://behance.net/" },
+    { "label": "Dribbble", "url": "https://dribbble.com/" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/" }
+  ],
+  "footerNote": "Designed & built with care"
+}

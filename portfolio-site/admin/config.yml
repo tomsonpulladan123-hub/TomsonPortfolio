@@ -1,0 +1,106 @@
+# =========================================================
+# ADMIN PANEL SETTINGS (Decap CMS)
+# The ONLY thing you must change: the "repo" line below.
+# Replace YOUR-GITHUB-USERNAME/portfolio with your repository.
+# =========================================================
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/portfolio
+  branch: main
+
+# Uncomment to edit on your own computer (see README → "Editing offline")
+# local_backend: true
+
+site_url: /
+display_url: /
+media_folder: images/uploads   # where uploaded images are stored
+public_folder: images/uploads  # how the site refers to them
+
+collections:
+  # ---------------------------------------------------------
+  # 1. SITE TEXT & DETAILS
+  # ---------------------------------------------------------
+  - name: settings
+    label: "Site text & details"
+    files:
+      - name: site
+        label: "Homepage, About & Contact"
+        file: content/site.json
+        fields:
+          - { label: "Your name", name: name, widget: string }
+          - { label: "Logo text (top-left)", name: logo, widget: string }
+          - { label: "Role line (above the big title)", name: role, widget: string }
+          - { label: "Availability (top bar, leave empty to hide)", name: availability, widget: string, required: false }
+          - { label: "City, Country", name: location, widget: string }
+          - { label: "Time zone (for the live clock, e.g. Asia/Kolkata)", name: timezone, widget: string, default: "Asia/Kolkata" }
+          - label: "Big hero title — one item per line. Wrap a word in *stars* for italic serif."
+            name: heroTitle
+            widget: list
+            field: { label: Line, name: line, widget: string }
+          - { label: "Intro text under the title", name: heroIntro, widget: text }
+          - label: "Scrolling marquee words"
+            name: marquee
+            widget: list
+            field: { label: Word, name: word, widget: string }
+          - { label: "About paragraph", name: aboutText, widget: text }
+          - { label: "Portrait photo", name: portrait, widget: image, required: false }
+          - label: "Services"
+            name: services
+            widget: list
+            field: { label: Service, name: service, widget: string }
+          - { label: "Contact heading (use *stars* for italic)", name: contactHeading, widget: string }
+          - { label: "Email", name: email, widget: string }
+          - { label: "Phone (optional)", name: phone, widget: string, required: false }
+          - label: "Social links"
+            name: socials
+            widget: list
+            summary: "{{fields.label}}"
+            fields:
+              - { label: "Name (e.g. Instagram)", name: label, widget: string }
+              - { label: "Link", name: url, widget: string }
+          - { label: "Footer note", name: footerNote, widget: string, required: false }
+
+  # ---------------------------------------------------------
+  # 2. PROJECTS: add, edit, reorder (drag) or delete your work
+  # ---------------------------------------------------------
+  - name: work
+    label: "Projects"
+    files:
+      - name: projects
+        label: "All projects (drag to reorder)"
+        file: content/projects.json
+        fields:
+          - label: "Projects"
+            name: projects
+            widget: list
+            label_singular: "project"
+            add_to_top: true
+            collapsed: true
+            summary: "{{fields.title}} — {{fields.category}} {{fields.year}}"
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "URL name (lowercase-with-dashes, must be unique)", name: slug, widget: string, hint: "e.g. solace-coffee — becomes yoursite/#/work/solace-coffee" }
+              - { label: "Category (used for the filter buttons)", name: category, widget: string, hint: "e.g. Branding, Poster, Packaging, Editorial" }
+              - { label: "Year", name: year, widget: string }
+              - { label: "Client", name: client, widget: string, required: false }
+              - { label: "Your role", name: role, widget: string, required: false }
+              - label: "Card size on homepage"
+                name: size
+                widget: select
+                default: normal
+                options:
+                  - { label: "Normal (half width)", value: normal }
+                  - { label: "Tall (half width, taller)", value: tall }
+                  - { label: "Wide (full width)", value: wide }
+              - { label: "Cover image", name: cover, widget: image }
+              - { label: "Short summary", name: summary, widget: string, required: false }
+              - { label: "Project story (leave a blank line between paragraphs)", name: description, widget: text, required: false }
+              - { label: "Live link (optional)", name: link, widget: string, required: false }
+              - label: "Gallery images"
+                name: gallery
+                widget: list
+                required: false
+                summary: "{{fields.image}}"
+                fields:
+                  - { label: "Image", name: image, widget: image }
+                  - { label: "Caption (optional)", name: caption, widget: string, required: false }
