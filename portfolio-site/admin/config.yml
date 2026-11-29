@@ -6,7 +6,7 @@
 # =========================================================
 backend:
   name: github
-  repo: tomsonpulladan123-hub/TomsonPortfolio
+  repo: YOUR-GITHUB-USERNAME/portfolio
   branch: main
 
 # Uncomment to edit on your own computer (see README → "Editing offline")
