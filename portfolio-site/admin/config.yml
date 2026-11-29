@@ -1,11 +1,12 @@
 # =========================================================
 # ADMIN PANEL SETTINGS (Decap CMS)
 # The ONLY thing you must change: the "repo" line below.
-# Replace YOUR-GITHUB-USERNAME/portfolio with your repository.
+# Set for: github.com/tomsonpulladan123-hub/TomsonPortfolio
+# Your site files are inside the portfolio-site folder of the repo.
 # =========================================================
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/portfolio
+  repo: tomsonpulladan123-hub/TomsonPortfolio
   branch: main
 
 # Uncomment to edit on your own computer (see README → "Editing offline")
@@ -13,7 +14,7 @@ backend:
 
 site_url: /
 display_url: /
-media_folder: images/uploads   # where uploaded images are stored
+media_folder: portfolio-site/images/uploads   # where uploaded images are stored
 public_folder: images/uploads  # how the site refers to them
 
 collections:
@@ -25,7 +26,7 @@ collections:
     files:
       - name: site
         label: "Homepage, About & Contact"
-        file: content/site.json
+        file: portfolio-site/content/site.json
         fields:
           - { label: "Your name", name: name, widget: string }
           - { label: "Logo text (top-left)", name: logo, widget: string }
@@ -68,7 +69,7 @@ collections:
     files:
       - name: projects
         label: "All projects (drag to reorder)"
-        file: content/projects.json
+        file: portfolio-site/content/projects.json
         fields:
           - label: "Projects"
             name: projects
@@ -79,7 +80,7 @@ collections:
             summary: "{{fields.title}} — {{fields.category}} {{fields.year}}"
             fields:
               - { label: "Title", name: title, widget: string }
-              - { label: "URL name (lowercase-with-dashes, must be unique)", name: slug, widget: string, hint: "e.g. solace-coffee — becomes yoursite/#/work/solace-coffee" }
+              - { label: "URL name (lowercase-with-dashes, must be unique)", name: slug, widget: string, hint: "e.g. solace-coffee — becomes yoursite/#project-solace-coffee" }
               - { label: "Category (used for the filter buttons)", name: category, widget: string, hint: "e.g. Branding, Poster, Packaging, Editorial" }
               - { label: "Year", name: year, widget: string }
               - { label: "Client", name: client, widget: string, required: false }
