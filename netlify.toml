@@ -1,0 +1,12 @@
+# The website lives in the portfolio-site folder of this repo.
+# No build step is needed: the site is plain HTML.
+[build]
+  base = "portfolio-site"
+  publish = "."
+  command = ""
+
+# Always fetch the newest content after you publish from /admin
+[[headers]]
+  for = "/content/*"
+  [headers.values]
+    Cache-Control = "no-cache"
